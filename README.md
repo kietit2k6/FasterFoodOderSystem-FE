@@ -87,7 +87,7 @@ FasterFoodOderSystem-FE/
 
 1. **Clone dự án về máy:**
    ```bash
-   git clone https://github.com/<your-username>/FasterFoodOderSystem-FE.git
+   git clone https://github.com/kietit2k6/FasterFoodOderSystem-FE.git
    ```
 
 2. **Di chuyển vào thư mục dự án:**
